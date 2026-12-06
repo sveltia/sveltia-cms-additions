@@ -16,6 +16,7 @@ words:
   - ciphertext
   - ciphertexts
   - Codeberg
+  - customendpoint
   - Decap
   - decaporg
   - deepl
@@ -40,6 +41,7 @@ words:
   - miniflare
   - nodejs
   - octocat
+  - Ollama
   - passwordless
   - pkce
   - preflights
