@@ -45,18 +45,18 @@
   },
   "dependencies": {
     "better-auth": "1.7.32",
-    "hono": "5.0.6",
+    "hono": "5.0.8",
     "kysely": "0.29.10"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "^1.13.2",
-    "@stylistic/eslint-plugin": "^6.1.1",
+    "@stylistic/eslint-plugin": "^6.1.2",
     "cspell": "^10.7.0",
     "eslint": "^9.39.5",
     "eslint-config-airbnb-extended": "^3.3.0",
-    "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-jsdoc": "^65.10.3",
-    "eslint-plugin-package-json": "^1.15.2",
+    "eslint-config-prettier": "^10.3.0",
+    "eslint-plugin-jsdoc": "^65.12.2",
+    "eslint-plugin-package-json": "^1.15.3",
     "eslint-plugin-unused-imports": "^4.4.1",
     "globals": "^17.15.1",
     "prettier": "^3.10.3",

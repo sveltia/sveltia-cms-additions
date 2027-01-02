@@ -17,4 +17,5 @@ minimumReleaseAgeExclude:
   - '@sveltia/*'
 
 overrides:
-  ws@>=8.0.0 <8.23.0: ^8.23.0
+  ws@>=8.0.0 <8.23.0: ^8.23.4
+  ws@>=8.0.0 <8.23.4: ^8.23.4
