@@ -508,6 +508,15 @@ export const migrations = [
       'ALTER TABLE provider_account ADD COLUMN access_rejected_at INTEGER',
     ],
   },
+  {
+    version: 17,
+    name: 'rule-check-retry',
+    statements: [
+      // Until when the provider, having been unable to tell whether a member a sign-up rule let in
+      // still belongs to the organization, isn’t asked again
+      'ALTER TABLE rule_member ADD COLUMN retry_at INTEGER',
+    ],
+  },
 ];
 
 /**
