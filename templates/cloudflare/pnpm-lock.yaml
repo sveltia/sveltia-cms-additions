@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@sveltia/cms-additions':
-        specifier: 1.5.1
-        version: 1.5.1
+        specifier: 1.5.2
+        version: 1.5.2
     devDependencies:
       wrangler:
         specifier: 4.177.0
@@ -688,8 +688,8 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@sveltia/cms-additions@1.5.1':
-    resolution: {integrity: sha512-upxB/bxS979O0hqf5xwRdF2PYKMKJ2dvYGKDi+2ILPqhdjdddW4dD6Y26Win6042P0NjAQFLu3jDQubmgguhkg==}
+  '@sveltia/cms-additions@1.5.2':
+    resolution: {integrity: sha512-kCtn38evC8JekhdRMB0BJ3+Fd7zzKlnsTpKzmZEX3/EtNiRThrZPtZ35r9zYyg9iBEW9VfXhVJwk2lTxt9eapA==}
     engines: {node: '>=26'}
 
   '@types/node@26.6.12':
@@ -809,8 +809,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono@5.0.6:
-    resolution: {integrity: sha512-1mYlei4WmYX7vg/+hN1Ok4MLmC2U6quQBOG4xBfwVIuAzmfWMckdF8N7oNqRNZrsGLF7iuhMvvxt660gf/C5SQ==}
+  hono@5.0.8:
+    resolution: {integrity: sha512-aqbUkZnz3AJIBk7bjIOivW3rsoYTgU0lQkP7u9HoPLu3z773Qtiiz93mZ7sd4fhYv/s84uubDV9m29fkLy/LVg==}
     engines: {node: '>=22.12.0'}
 
   jose@6.3.1:
@@ -1222,10 +1222,10 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@sveltia/cms-additions@1.5.1':
+  '@sveltia/cms-additions@1.5.2':
     dependencies:
       better-auth: 1.7.32
-      hono: 5.0.6
+      hono: 5.0.8
       kysely: 0.29.10
     transitivePeerDependencies:
       - '@lynx-js/react'
@@ -1340,7 +1340,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@5.0.6: {}
+  hono@5.0.8: {}
 
   jose@6.3.1: {}
 
