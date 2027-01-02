@@ -162,7 +162,7 @@ The interface is pitched at what the core needs, not at how GitHub does it:
  * the site’s repository with the user’s role.
  * @property {(context, token) => Promise<boolean>} revokeToken
  * @property {OAuthSignIn | null} signIn Sign-in with the provider, if it offers it.
- * @property {(context, args: { group, login }) => Promise<boolean | null>} isGroupMember For sign-up
+ * @property {(context, args: { group, user: { id, login } }) => Promise<boolean | null>} isGroupMember For sign-up
  * rules; `null` if it couldn’t be checked.
  */
 ```
